@@ -1,5 +1,16 @@
 [
   {
+    "episode_id": "EP.01",
+    "title": "우리 깡통이는 틀릴 리 없어!",
+    "subtitle": "긍정 후기만 분석한 AI",
+    "concept": "확증편향",
+    "panel_count": 18,
+    "status": "published",
+    "html_path": "episodes/01.html",
+    "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/01.html",
+    "published_at": "2026-11-29"
+  },
+  {
     "episode_id": "EP.02",
     "title": "딱 하나만 추천해 주세요",
     "subtitle": "영양제 추천 전쟁",
