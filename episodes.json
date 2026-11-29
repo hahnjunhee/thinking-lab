@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "episode_id": "EP.02",
+    "title": "딱 하나만 추천해 주세요",
+    "subtitle": "영양제 추천 전쟁",
+    "concept": "문제 정의",
+    "panel_count": 18,
+    "status": "published",
+    "html_path": "episodes/02.html",
+    "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/02.html",
+    "published_at": "2026-11-29"
+  }
+]
