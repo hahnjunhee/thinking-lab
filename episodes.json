@@ -9,5 +9,16 @@
     "html_path": "episodes/02.html",
     "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/02.html",
     "published_at": "2026-11-29"
+  },
+  {
+    "episode_id": "EP.03",
+    "title": "로션 하나만 사자고요!",
+    "subtitle": "틀리지 않으려는 사람과, 빨리 끝내려는 사람",
+    "concept": "정보 탐색 비용",
+    "panel_count": 18,
+    "status": "published",
+    "html_path": "episodes/03.html",
+    "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/03.html",
+    "published_at": "2026-11-29"
   }
 ]
