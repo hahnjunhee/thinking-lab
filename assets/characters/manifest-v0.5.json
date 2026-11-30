@@ -1,0 +1,84 @@
+{
+  "version": "0.5",
+  "source_archive_sha256": "36b75ccdbc4439bb931f7d88b7a721451f223758823055643d7158a6a6deeef7",
+  "references": [
+    {
+      "filename": "master-v0.5.webp",
+      "path": "assets/characters/master-v0.5.webp",
+      "sha256": "d3e366379027e6b49751b459f212bc5467cc07bb848d83b8a319eab4e8657c34",
+      "bytes": 1371860,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "format": "image/webp",
+      "usage": "identity_overview",
+      "input_verified": false
+    },
+    {
+      "filename": "choi-professor.webp",
+      "path": "assets/characters/choi-professor.webp",
+      "sha256": "966942b025e75ab4b5cd8963b97358c04a96703d8dc686826c3c0442c0d4e7b0",
+      "bytes": 149326,
+      "dimensions": [
+        308,
+        400
+      ],
+      "format": "image/webp",
+      "usage": "generation_reference",
+      "input_verified": false
+    },
+    {
+      "filename": "kim.webp",
+      "path": "assets/characters/kim.webp",
+      "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd",
+      "bytes": 101692,
+      "dimensions": [
+        293,
+        400
+      ],
+      "format": "image/webp",
+      "usage": "generation_reference",
+      "input_verified": false
+    },
+    {
+      "filename": "yoon.webp",
+      "path": "assets/characters/yoon.webp",
+      "sha256": "fd30d21b24700ff8d672b5c2f7ab915c9abb88667620ffbc9ffc4103bc64ba0a",
+      "bytes": 128454,
+      "dimensions": [
+        289,
+        400
+      ],
+      "format": "image/webp",
+      "usage": "generation_reference",
+      "input_verified": false
+    },
+    {
+      "filename": "choi-ceo.webp",
+      "path": "assets/characters/choi-ceo.webp",
+      "sha256": "2ff737055b5925883a800e4f9ab94c67edd3e61d6d3351138cab262432108169",
+      "bytes": 121618,
+      "dimensions": [
+        286,
+        400
+      ],
+      "format": "image/webp",
+      "usage": "generation_reference",
+      "input_verified": false
+    },
+    {
+      "filename": "robot-cat.webp",
+      "path": "assets/characters/robot-cat.webp",
+      "sha256": "43d98d3c16e8348d7334ed1a5d0ea904157edace06746b42a923f5518238d17c",
+      "bytes": 103970,
+      "dimensions": [
+        296,
+        400
+      ],
+      "format": "image/webp",
+      "usage": "generation_reference",
+      "input_verified": false
+    }
+  ]
+}
