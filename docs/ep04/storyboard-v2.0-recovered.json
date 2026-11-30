@@ -1,0 +1,384 @@
+{
+  "episode": "EP.04",
+  "story_version": "v2.0",
+  "title": "불안이 사라지면 나는 멈출까?",
+  "status": "source_recovery_review",
+  "canonical_selection": false,
+  "approval_scope": "2026-11-29 사용자 v2.0 재시작 방향 승인. 이 복구 문서·누락 대사·프롬프트·개별 컷의 승인을 의미하지 않는다.",
+  "source": {
+    "type": "conversation_retrieval",
+    "conversation": "내용 분석하기",
+    "assistant_message_at": "2026-11-29T15:49:48Z",
+    "user_direction_at": "2026-11-29T15:52:14Z",
+    "exact_full_message_available": false
+  },
+  "character_canon": "v0.5",
+  "image_regeneration_performed": false,
+  "panels": [
+    {
+      "id": "01",
+      "scene_summary": "늦은 밤 합격 화면",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": [
+        "드디어 끝났다."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "02",
+      "scene_summary": "과거 합격증과 메모",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [],
+      "dialogue": [
+        "이것만 따면",
+        "이번까지만",
+        "이제는 충분하겠지"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "03",
+      "scene_summary": "새 시험 일정 검색",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": null,
+      "dialogue_status": "not_recovered",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "04",
+      "scene_summary": "책을 덮는 순간 그림자 등장",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "벌써 쉬려고?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "05",
+      "scene_summary": "그림자의 동기 비교",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "네 동기들은 지금도 공부하고 있을 텐데."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "06",
+      "scene_summary": "김대리의 원망",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "너 때문에 하루도 마음 편하게 쉰 적이 없어."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "07",
+      "scene_summary": "그림자의 반문",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "그런데 나 없었으면 네가 여기까지 왔을까?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "08",
+      "scene_summary": "깡통이의 스트레스 분석",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "깡통이"
+      ],
+      "dialogue": [
+        "김대리님의 스트레스 원인을 분석했습니다. 불안과 열등감입니다."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        },
+        {
+          "path": "assets/characters/robot-cat.webp",
+          "sha256": "43d98d3c16e8348d7334ed1a5d0ea904157edace06746b42a923f5518238d17c"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "09",
+      "scene_summary": "화면의 불안 삭제 버튼",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "깡통이"
+      ],
+      "dialogue": [
+        "불안 삭제",
+        "삭제하시겠습니까?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/robot-cat.webp",
+          "sha256": "43d98d3c16e8348d7334ed1a5d0ea904157edace06746b42a923f5518238d17c"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "10",
+      "scene_summary": "김대리의 손이 버튼 앞에서 멈춤",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": null,
+      "dialogue_status": "not_recovered",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "11",
+      "scene_summary": "불안 삭제 이후의 삶에 대한 두려움",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": [
+        "잠깐만. 이걸 없애면…… 나, 열심히 안 살게 되는 거 아니야?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "12",
+      "scene_summary": "높은 직급·성취 후에도 새 목표를 검색",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": null,
+      "dialogue_status": "not_recovered",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "13",
+      "scene_summary": "경쟁 없는 편안한 삶도 두려움",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": null,
+      "dialogue_status": "not_recovered",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "14",
+      "scene_summary": "두 삶 모두 원하지 않는다는 자각",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": [
+        "둘 다 내가 원하는 삶은 아닌데……."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "15",
+      "scene_summary": "최교수의 질문과 김대리의 생각",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "최교수",
+        "김대리"
+      ],
+      "dialogue": [
+        "김대리님은 언제부터 자신이 부족하다는 걸 증명하지 않으면 안 됐나요?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/choi-professor.webp",
+          "sha256": "966942b025e75ab4b5cd8963b97358c04a96703d8dc686826c3c0442c0d4e7b0"
+        },
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "16",
+      "scene_summary": "멈추면 뒤처진다는 믿음을 돌아봄",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리"
+      ],
+      "dialogue": [
+        "모르겠어요. 그냥…… 멈추면 뒤처지는 줄 알았어요."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "17",
+      "scene_summary": "그림자와 김대리의 대화",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "또 공부하게?",
+        "응. 오늘은 네가 시켜서 하는 건 아니야."
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    },
+    {
+      "id": "18",
+      "scene_summary": "그림자가 채찍을 내려놓고 옆에 앉음",
+      "scene_text_status": "retrieval_summary_not_verbatim",
+      "characters": [
+        "김대리",
+        "그림자"
+      ],
+      "dialogue": [
+        "근데 너도 같이 읽을래?"
+      ],
+      "dialogue_status": "retrieved_excerpt_not_full_source_verified",
+      "references": [
+        {
+          "path": "assets/characters/kim.webp",
+          "sha256": "3c688a6d87c2155590179a170c177a6b4b28c06bf6216f14e193b2fa587911cd"
+        }
+      ],
+      "generation_ready": false,
+      "input_verified": false
+    }
+  ]
+}
