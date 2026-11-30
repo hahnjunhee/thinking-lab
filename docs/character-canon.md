@@ -42,3 +42,6 @@ Thinking Lab B3 흑백 웹툰, 굵은 선과 명확한 표정. 단독 컷 한 �
 [v2.2](production-workflow-v2.2.md)의 제작·배포 승인 규칙과 [v2.3](production-workflow-v2.3.md)의 연출·Scene Lock을 적용한다. 6컷 그리드 일괄 생성 대신 한 컷씩 생성하고 대사는 이미지 내 통합한다. STYLE-D는 화풍 이름이며 윤과장 D형과 별개다.
 
 [EP.04 콘티 명칭 정정](ep04/storyboard-character-v0.5.md)과 [프롬프트 정정](ep04/prompts-character-v0.5.md)을 적용한다. 대표 컷 생성 전에 실제 참조 전달 검증이 필요하다. 기존 09·12컷 후보는 승인 상태로 승격하지 않는다.
+
+## EP.04 버전별 적용 범위
+[출처·버전 대조](ep04/source-reconciliation.md)에 따라 v2.0의 최교수 장면은 15컷, 별도 「아직 부족한 사람입니다」 후보의 교수 장면은 09컷으로 분리한다. 캐릭터 명칭은 공통 적용하되 두 콘티의 컷 번호·대사를 혼합하지 않는다. [v2.0 복구 기록](ep04/storyboard-v2.0-recovered.md)은 검토용이며 최종 원문·생성 승인본이 아니다.
