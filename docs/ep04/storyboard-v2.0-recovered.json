@@ -10,7 +10,9 @@
     "conversation": "내용 분석하기",
     "assistant_message_at": "2026-11-29T15:49:48Z",
     "user_direction_at": "2026-11-29T15:52:14Z",
-    "exact_full_message_available": false
+    "exact_full_message_available": false,
+    "dialogue_recheck_date": "2026-12-01",
+    "dialogue_recheck_method": "conversation_retrieval"
   },
   "character_canon": "v0.5",
   "image_regeneration_performed": false,
@@ -58,7 +60,7 @@
         "김대리"
       ],
       "dialogue": null,
-      "dialogue_status": "not_recovered",
+      "dialogue_status": "not_listed_in_retrieved_source",
       "references": [
         {
           "path": "assets/characters/kim.webp",
@@ -66,7 +68,11 @@
         }
       ],
       "generation_ready": false,
-      "input_verified": false
+      "input_verified": false,
+      "scene_excerpt": "김대리가 새로운 자격증 시험 일정을 검색한다. 합격의 기쁨은 이미 사라져 있다.",
+      "scene_excerpt_status": "retrieved_quote_full_message_unavailable",
+      "silence_confirmed": false,
+      "dialogue_check_note": "2026-12-01 재검색에서 지문과 대사 항목 없음이 보고됨. 전체 원문 직접 열람 미완료. 무대사·검색 완전성을 확정하지 않음."
     },
     {
       "id": "04",
@@ -206,7 +212,7 @@
         "김대리"
       ],
       "dialogue": null,
-      "dialogue_status": "not_recovered",
+      "dialogue_status": "not_listed_in_retrieved_source",
       "references": [
         {
           "path": "assets/characters/kim.webp",
@@ -214,7 +220,11 @@
         }
       ],
       "generation_ready": false,
-      "input_verified": false
+      "input_verified": false,
+      "scene_excerpt": "버튼을 누르려던 김대리의 손이 멈춘다.",
+      "scene_excerpt_status": "retrieved_quote_full_message_unavailable",
+      "silence_confirmed": false,
+      "dialogue_check_note": "2026-12-01 재검색에서 지문과 대사 항목 없음이 보고됨. 전체 원문 직접 열람 미완료. 무대사·검색 완전성을 확정하지 않음."
     },
     {
       "id": "11",
@@ -244,7 +254,7 @@
         "김대리"
       ],
       "dialogue": null,
-      "dialogue_status": "not_recovered",
+      "dialogue_status": "not_listed_in_retrieved_source",
       "references": [
         {
           "path": "assets/characters/kim.webp",
@@ -252,7 +262,11 @@
         }
       ],
       "generation_ready": false,
-      "input_verified": false
+      "input_verified": false,
+      "scene_excerpt": "김대리가 상상하는 첫 번째 미래. 높은 직급과 수많은 성취. 그러나 늙어서도 새로운 목표를 검색한다.",
+      "scene_excerpt_status": "retrieved_quote_full_message_unavailable",
+      "silence_confirmed": false,
+      "dialogue_check_note": "2026-12-01 재검색에서 지문과 대사 항목 없음이 보고됨. 전체 원문 직접 열람 미완료. 무대사·검색 완전성을 확정하지 않음."
     },
     {
       "id": "13",
@@ -262,7 +276,7 @@
         "김대리"
       ],
       "dialogue": null,
-      "dialogue_status": "not_recovered",
+      "dialogue_status": "not_listed_in_retrieved_source",
       "references": [
         {
           "path": "assets/characters/kim.webp",
@@ -270,7 +284,11 @@
         }
       ],
       "generation_ready": false,
-      "input_verified": false
+      "input_verified": false,
+      "scene_excerpt": "두 번째 미래. 아무런 경쟁도 하지 않는 편안한 삶. 김대리는 그 모습도 두렵다.",
+      "scene_excerpt_status": "retrieved_quote_full_message_unavailable",
+      "silence_confirmed": false,
+      "dialogue_check_note": "2026-12-01 재검색에서 지문과 대사 항목 없음이 보고됨. 전체 원문 직접 열람 미완료. 무대사·검색 완전성을 확정하지 않음."
     },
     {
       "id": "14",
