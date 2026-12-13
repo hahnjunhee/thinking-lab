@@ -31,5 +31,16 @@
     "html_path": "episodes/03.html",
     "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/03.html",
     "published_at": "2026-11-29"
+  },
+  {
+    "episode_id": "EP.05",
+    "title": "김대리의 양수발전소",
+    "subtitle": "마음도 퇴근하고 싶다",
+    "concept": "휴식과 주의 전환",
+    "panel_count": 18,
+    "status": "published",
+    "html_path": "episodes/05.html",
+    "public_url": "https://hahnjunhee.github.io/thinking-lab/episodes/05.html",
+    "published_at": "2026-12-13"
   }
 ]
